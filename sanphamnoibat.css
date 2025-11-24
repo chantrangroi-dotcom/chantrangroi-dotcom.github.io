@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Fredoka:wght@600;700&display=swap');
+
+:root {
+  --primary: #007bff;
+  --accent: #00c2ff;
+  --text: #0d3b66;
+  --bg: #eaf6ff;
+  --white: #ffffff;
+
+  --card-bg: #ffffff;
+  --card-shadow: rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* ---------------- TOP MENU ---------------- */
+.top-menu {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  padding: 12px 0;
+  color: var(--white);
+}
+
+.menu-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--white);
+}
+
+.top-menu nav {
+  display: flex;
+  gap: 32px;
+}
+
+.top-menu nav a {
+  text-decoration: none;
+  color: var(--white);
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.top-menu nav a:hover {
+  opacity: 0.8;
+}
+
+/* SEARCH */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search input {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  width: 200px;
+  font-size: 15px;
+}
+
+.search button {
+  background: var(--primary);
+  border: none;
+  color: var(--white);
+  padding: 8px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search button:hover {
+  background: var(--accent);
+}
+
+/* ---------------- SECTION TITLE ---------------- */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+/* ---------------- PRODUCT GRID ---------------- */
+.products {
+  padding: 40px 0;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: var(--card-bg);
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 5px 18px var(--card-shadow);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.product-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-top: 12px;
+}
+
+.product-card p {
+  font-size: 15px;
+  margin: 8px 0 16px;
+  color: #4a6375;
+}
+
+/* BUTTON MUA NGAY */
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  color: var(--white);
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+}
+
+/* ---------------- FOOTER ---------------- */
+.footer {
+  background: var(--primary);
+  padding: 14px 0;
+  text-align: center;
+  color: var(--white);
+  margin-top: 40px;
+}
